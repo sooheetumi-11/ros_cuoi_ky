@@ -1,7 +1,5 @@
 # Robot Description (ROS 2)
 
-Dự án này chứa mô hình URDF/Xacro cho một robot di chuyển 2 bánh vi sai (differential drive) được trang bị tay máy 2 bậc tự do (2-DOF) và các cảm biến cơ bản: **LiDAR**, **IMU**, và **Encoder (Odometry)**. Dự án đã được cấu hình đầy đủ để mô phỏng trên **Gazebo** và hiển thị trên **RViz 2**.
-
 ## 1. Yêu cầu hệ thống (Prerequisites)
 - Hệ điều hành: Ubuntu 22.04 (Khuyên dùng)
 - ROS 2: Humble / Iron / Jazzy
