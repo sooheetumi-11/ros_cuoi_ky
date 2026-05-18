@@ -52,9 +52,9 @@ ros2 launch robot_description gazebo.launch.py
 # Chọn một trong các world sau:
 world_file_path = os.path.join(pkg_share, 'worlds', 'hallway.world')
 # Hoặc
-world_file_path = os.path.join(pkg_share, 'worlds', 'office_loop')
+world_file_path = os.path.join(pkg_share, 'worlds', 'office_loop.world')
 # Hoặc
-world_file_path = os.path.join(pkg_share, 'worlds', 'room_10x10')
+world_file_path = os.path.join(pkg_share, 'worlds', 'room_10x10.world')
 ```
 
 ### Bước 3: Khởi Động Mapping
