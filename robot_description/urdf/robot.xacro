@@ -1,0 +1,222 @@
+<?xml version="1.0" ?>
+<robot name="robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find robot_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find robot_description)/urdf/robot.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-0.006290092572016876 -2.5636392359626477e-17 0.02622585183003883" rpy="0 0 0"/>
+    <mass value="0.421463242779758"/>
+    <inertia ixx="0.000943" iyy="0.00124" izz="0.001777" ixy="-0.0" iyz="-0.0" ixz="-2.5e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="imu_1">
+  <inertial>
+    <origin xyz="-5.551115123125783e-18 1.6653345369377347e-18 0.002499999999999998" rpy="0 0 0"/>
+    <mass value="0.00785"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0 -0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/imu_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0 -0.0 -0.005" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/imu_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="lidar_1">
+  <inertial>
+    <origin xyz="0.0 3.350707812570622e-18 0.007500000000000007" rpy="0 0 0"/>
+    <mass value="0.08323257036604456"/>
+    <inertia ixx="6e-06" iyy="6e-06" izz="9e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.085 -0.0 -0.05" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/lidar_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.085 -0.0 -0.05" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/lidar_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="caster_1">
+  <inertial>
+    <origin xyz="0.0 -2.513030859427963e-18 -0.010312500000000018" rpy="0 0 0"/>
+    <mass value="0.013147565255273283"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.075 -0.0 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/caster_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.075 -0.0 -0.0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/caster_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="wheel_2">
+  <inertial>
+    <origin xyz="-1.7763568394002505e-15 0.012499999999999997 -1.734723475976807e-18" rpy="0 0 0"/>
+    <mass value="0.1162098684507766"/>
+    <inertia ixx="5.3e-05" iyy="9.3e-05" izz="5.3e-05" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.04 -0.0825 -0.015" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/wheel_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.04 -0.0825 -0.015" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/wheel_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="wheel_1">
+  <inertial>
+    <origin xyz="-1.8457457784393227e-15 -0.012499999999999997 2.7755575615628914e-17" rpy="0 0 0"/>
+    <mass value="0.1162098684507766"/>
+    <inertia ixx="5.3e-05" iyy="9.3e-05" izz="5.3e-05" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.04 0.0825 -0.015" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.04 0.0825 -0.015" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_arm_1_1">
+  <inertial>
+    <origin xyz="9.726459637704466e-12 -0.0036420749243865694 0.029237133239545007" rpy="0 0 0"/>
+    <mass value="0.14243407770500235"/>
+    <inertia ixx="4.6e-05" iyy="4.5e-05" izz="9e-06" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0 -0.015 -0.07" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/link_arm_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0 -0.015 -0.07" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/link_arm_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="link_arm_2_1">
+  <inertial>
+    <origin xyz="1.493623957848911e-10 -7.37257477290143e-17 0.04004349182295744" rpy="0 0 0"/>
+    <mass value="0.18608798415650088"/>
+    <inertia ixx="0.000109" iyy="0.000111" izz="1.3e-05" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0 -0.0075 -0.127" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/link_arm_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0 -0.0075 -0.127" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://robot_description/meshes/link_arm_2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Rigid 1" type="fixed">
+  <origin xyz="0.0 0.0 0.005" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="imu_1"/>
+</joint>
+
+<joint name="Rigid 2" type="fixed">
+  <origin xyz="0.085 0.0 0.05" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="lidar_1"/>
+</joint>
+
+<joint name="Rigid 3" type="fixed">
+  <origin xyz="0.075 0.0 0.0" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="caster_1"/>
+</joint>
+
+<joint name="Revolute 4" type="continuous">
+  <origin xyz="-0.04 0.0825 0.015" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="wheel_2"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="Revolute 5" type="continuous">
+  <origin xyz="-0.04 -0.0825 0.015" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="wheel_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="Revolute 6" type="revolute">
+  <origin xyz="0.0 0.015 0.07" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="link_arm_1_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="0.785398" lower="-0.785398" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 7" type="revolute">
+  <origin xyz="0.0 -0.0075 0.057" rpy="0 0 0"/>
+  <parent link="link_arm_1_1"/>
+  <child link="link_arm_2_1"/>
+  <axis xyz="-0.0 1.0 -0.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+</robot>
